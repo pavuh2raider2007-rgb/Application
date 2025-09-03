@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title><center>REGISTRATION FORM</center></title>
+        <style>
+                        /* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f5f6fa;
+  color: #2f3640;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background-color: #273c75;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+/* Navigation */
+nav {
+  background-color: #40739e;
+  padding: 10px 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main {
+  padding: 20px;
+  background-color: white;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* Buttons */
+.button {
+  background-color: #44bd32;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #4cd137;
+}
+
+/* Forms */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdde1;
+  border-radius: 3px;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: #353b48;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>APPLICATION FORM</h1>
+                <nav>
+                    <ul>
+                        <li><a href="#">HOME</a></li>
+                        <li><a href="#">ABOUT US</a></li>
+                        <li><a href="#">HELP</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <main>
+           <h2>FILL THE BELOW FORM</h2><br><br>
+         <form action="app33.html" method="get">
+            <lable for="name">Name:</lable>
+            <input type="text" name="Name" required><br><br>
+            <label for="Date of Birth">DOB:</label>
+            <input type="date" name="DOB"required><br><br>
+            <lable for="Phone">Phone number:</lable>
+            <input type="tel" name="Phone"pattern="[0-9]{10}"maxlenghth="10"required><br><br>
+            <lable for="Program">Program:</lable>
+            <select id="Program" name="Program">
+                <option value="BCA">Bachelor of computer application</option>
+                <option value="B.TECH">Bachelore of Technology</option>
+                <option vlaue="B.COM">Bachelore of Commerce</option>
+                <option value="BBA">Bachelore of Business Administration</option>
+            </select><br><br>
+            <lable for="Specializtion">Specializtion</lable>
+                <input type="checkbox" name="course" value="DS">Data science
+                <input type="checkbox" name="course" value="AI&ML">Artificial Inteligence and Mechine learning<br><br>
+                <input type="checkbox" name="course" value="general">general
+                <input type="checkbox" name="course" value="Cs">Cyber security<br><br>
+            </lable>
+            <lable for="Mode">Mode</lable>
+            <input type="radio" name="mode" value="class room">class room
+            <input type="radio" name="mode" value="online">online<br><br>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+         </form>
+        </div>
+    </main>
+    </body>
+</html>
